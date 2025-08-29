@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  
+  body {
+    @apply antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-pink-500 to-red-500 hover:from-pink-600 hover:to-red-600 text-white font-medium py-2 px-6 rounded-lg transition-all duration-200 transform hover:scale-105 shadow-lg hover:shadow-xl;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-200 hover:bg-gray-300 text-gray-800 font-medium py-2 px-4 rounded-lg transition-all duration-200 hover:shadow-md;
+  }
+  
+  .card {
+    @apply bg-white/90 backdrop-blur-sm rounded-xl shadow-lg border border-pink-100 p-6 hover:shadow-xl transition-all duration-200;
+  }
+  
+  .upload-area {
+    @apply border-2 border-dashed border-pink-300 rounded-xl p-12 text-center cursor-pointer transition-all duration-300 hover:border-pink-500 hover:bg-pink-50/50 hover:shadow-lg;
+  }
+  
+  .upload-area:hover {
+    @apply transform scale-[1.02];
+  }
+  
+  .slider {
+    @apply appearance-none bg-gradient-to-r from-pink-200 to-pink-400 rounded-lg h-2 outline-none;
+  }
+  
+  .slider::-webkit-slider-thumb {
+    @apply appearance-none w-6 h-6 bg-gradient-to-r from-pink-500 to-red-500 rounded-full cursor-pointer shadow-lg hover:shadow-xl transition-all duration-200;
+  }
+  
+  .slider::-moz-range-thumb {
+    @apply w-6 h-6 bg-gradient-to-r from-pink-500 to-red-500 rounded-full cursor-pointer border-0 shadow-lg;
+  }
+  
+  .style-button {
+    @apply p-3 rounded-lg border-2 transition-all duration-200 hover:transform hover:scale-105;
+  }
+  
+  .style-button.active {
+    @apply border-pink-500 bg-gradient-to-r from-pink-50 to-red-50 shadow-md;
+  }
+  
+  .style-button-inactive {
+    @apply border-gray-200 transition-all duration-200;
+  }
+  
+  .style-button-inactive:hover {
+    @apply border-pink-300;
+  }
+  
+  .theme-button {
+    @apply p-2 rounded-lg border text-sm transition-all duration-200 hover:transform hover:scale-105;
+  }
+  
+  .theme-button.active {
+    @apply border-pink-500 bg-gradient-to-r from-pink-50 to-red-50 text-pink-700 shadow-md;
+  }
+  
+  .theme-button-inactive {
+    @apply border-gray-200 transition-all duration-200;
+  }
+  
+  .theme-button-inactive:hover {
+    @apply border-pink-300;
+  }
+}
